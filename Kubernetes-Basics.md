@@ -16,6 +16,7 @@ Referen: https://kubernetes.io/docs/tutorials/configuration
 ![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/Secrets%20in%20Pods.PNG)
 * Security Context
 ![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/Security%20Context.PNG)
+Referen: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/
 
 
 
