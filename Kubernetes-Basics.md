@@ -11,4 +11,7 @@
 ![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/Variables%20in%20Kubernetes.PNG)
 Referen: https://kubernetes.io/docs/tutorials/configuration
 
+* Create Secrets
+
+
 
