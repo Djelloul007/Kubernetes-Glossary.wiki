@@ -14,6 +14,8 @@ Referen: https://kubernetes.io/docs/tutorials/configuration
 * Create Secrets
 ![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/CreateSecrets.PNG)
 ![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/Secrets%20in%20Pods.PNG)
+* Security Context
+![](https://github.com/Djelloul007/Kubernetes-Glossary/blob/master/Security%20Context.PNG)
 
 
 
